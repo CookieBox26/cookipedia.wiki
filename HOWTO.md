@@ -77,7 +77,8 @@ body 要素内容
 その記事を何かしらのカテゴリに所属させたいときは、記事本文の最下部に以下のように記述してください。複数のカテゴリに所属させても構いません。新規カテゴリを作成したいときは記事の方でカテゴリ名とカテゴリページファイル名を指定すれば、スクリプト実行時にカテゴリページファイルが自動生成されます。
 ```html
 <div class="categories">
-<a href="../categories/category_matrix.html">行列</a>
+<a href="../categories/category_transformer.html">Transformer</a> |
+<a href="../categories/category_neurips_2021.html">NeurIPS&nbsp;2021</a>
 </div>
 ```
 
