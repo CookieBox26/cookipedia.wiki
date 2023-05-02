@@ -1,14 +1,14 @@
 新規に記事を作成するときは以下の手順で作成してください。
 
 ## html ファイルの作成
-以下の内容で articles/xxx.html を作成してください。ファイル名は既存の記事と重複していなければ何でもよいです。title タグだけ ```<title>記事名 - Cookipedia</title>``` にしてください（こうしなくても記事の表示に支障はありませんが、記事をブラウザで閲覧したときのタイトルバーに影響します）。
+以下の内容で articles/xxx.html を作成してください。ファイル名は既存の記事と重複していなければ何でもよいです。
 ```html
 <!DOCTYPE HTML>
 <html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>コレスキー分解 - Cookipedia</title>
+<title></title>
 <link rel="stylesheet" type="text/css" href="../style.css">
 <script src="../funcs.js"></script>
 </head>
@@ -36,8 +36,6 @@ body 要素内容
 <div id="smartphone-header"></div>
 <div class="item">
 <h1>コレスキー分解</h1>
-<p>コレスキー分解とは、</p>
-<br/>
 <!--
 ここに記事本文を記述してください。
 -->
@@ -50,12 +48,6 @@ body 要素内容
 - main.main： メインコンテンツの外枠です。
   - div#smartphone-header： スマートフォンではサイドバーを表示しない代わりにこちらを表示します。内容は自動生成するので自分で記述する必要はありません。
   - div.item： <u>必ず h1 要素を一つだけ記述し</u> ```<h1>記事名</h1>``` としてください（記事一覧及びカテゴリページにこの記事名が参照されます）。それに続けて記事本文を記述してください。後述の記述ルールにしたがってください。
-
-## 記事一覧及びカテゴリページへの反映
-記事を完成しコミットする前に以下のスクリプトを実行してください。作成した記事が記事一覧及びカテゴリページに反映されます。記事名を変更して再実行するなどしても構いません。
-```sh
-./create_index.sh
-```
 
 ## 記述ルール
 基本的に HTML で適当に記述すればよいですが以下の機能があります。  
